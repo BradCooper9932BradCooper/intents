@@ -1,7 +1,6 @@
+use super::{DefusePayload, ExtractDefusePayload};
 use defuse_erc191::SignedErc191Payload;
 use near_sdk::{serde::de::DeserializeOwned, serde_json};
-
-use super::{DefusePayload, ExtractDefusePayload};
 
 impl<T> ExtractDefusePayload<T> for SignedErc191Payload
 where
