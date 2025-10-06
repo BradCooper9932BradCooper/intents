@@ -70,3 +70,5 @@ After building, the artifacts of the build will be in the `res` directory.
 - Verifier/Defuse smart contract: The primary contract for NEAR Intents discussed in this readme file.
 - `PoA Token` and `PoA factory` contract: Contracts responsible for the Proof of Authority bridge. These help in transferring tokens from other assets (e.g., Bitcoin, Ethereum, Solana, etc) to the NEAR blockchain, so that transactions in the NEAR Intents can happen.
 - Controller interface: Interface [for contract](https://github.com/aurora-is-near/aurora-controller-factory) responsible for upgrading smart contracts and migrating their state.
+
+<!-- Auto-update: 2025-10-06T22:32:06.374529 -->
