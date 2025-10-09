@@ -16,3 +16,5 @@ spec:
   system: intents-protocol
   deployedAt:
     - contract:near/mainnet/omft.near
+
+# Update: 2025-10-09
